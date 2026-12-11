@@ -10,13 +10,13 @@
     <!-- Manifest File -->
     <link rel="manifest" href="/manifest.json" />
 
-    <title>Deepak Guptha | Product Designer, UI/UX Designer & UI Developer</title>
-    <meta name="description" content="Portfolio of Deepak Guptha Sitharaman: Product Designer, UI/UX Designer and UI Developer with a Master's in Human-Centered Interaction Design and 10+ years in web and mobile development. Figma to React and TypeScript." />
+    <title>Deepak Guptha | Product Designer</title>
+    <meta name="description" content="Deepak Guptha Sitharaman, Product Designer. I design internal tools and data-heavy dashboards, and I build them too: Master's in Human-Centered Interaction Design, 10+ years building web and mobile interfaces." />
     <link rel="canonical" href="https://vzan2012.github.io/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Deepak Guptha" />
-    <meta property="og:title" content="Deepak Guptha | Product Designer, UI/UX Designer & UI Developer" />
-    <meta property="og:description" content="Portfolio of Deepak Guptha Sitharaman: Product Designer, UI/UX Designer and UI Developer with a Master's in Human-Centered Interaction Design and 10+ years in web and mobile development. Figma to React and TypeScript." />
+    <meta property="og:title" content="Deepak Guptha | Product Designer" />
+    <meta property="og:description" content="Deepak Guptha Sitharaman, Product Designer. I design internal tools and data-heavy dashboards, and I build them too: Master's in Human-Centered Interaction Design, 10+ years building web and mobile interfaces." />
     <meta property="og:url" content="https://vzan2012.github.io/" />
     <meta property="og:image" content="https://vzan2012.github.io/og-screenshot.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -27,7 +27,7 @@
   "@type": "Person",
   "name": "Deepak Guptha Sitharaman",
   "url": "https://vzan2012.github.io/",
-  "jobTitle": "Product Designer and UI Developer",
+  "jobTitle": "Product Designer",
   "image": "https://vzan2012.github.io/og-screenshot.jpg",
   "address": {
     "@type": "PostalAddress",
@@ -118,15 +118,8 @@
     <!-- Bootstrap core CSS -->
     <link href="/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
 
-    <!-- Custom fonts for this template -->
-    <link
-      href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:100,200,300,400,500,600,700,800,900"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i"
-      rel="stylesheet"
-    />
+    <!-- Custom fonts for this template (Inter, self-hosted in /fonts) -->
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link
       href="/vendor/font-awesome/css/font-awesome.min.css"
       rel="stylesheet"
@@ -139,6 +132,7 @@
 
     <!-- Custom styles for this template -->
     <link rel="stylesheet" href="/src/css/resume.css" />
+    <link rel="stylesheet" href="/src/css/refresh.css" />
 
     <!-- Magnify Popup Styles -->
     <link rel="stylesheet" href="/src/css/magnific-popup.css" />
@@ -167,7 +161,7 @@
       id="sideNav"
     >
       <a class="navbar-brand js-scroll-trigger" href="#page-top">
-        <span class="d-block d-lg-none d-mobile-color">Deepak's Resume</span>
+        <span class="d-block d-lg-none d-mobile-color">Deepak Guptha</span>
         <span
           class="d-none d-lg-block"
           data-toggle="tooltip"
@@ -260,30 +254,23 @@
             Deepak Guptha
             <span class="text-primary">Sitharaman</span>
           </h1>
-          <div class="subheading mb-3">
-            <i class="fa fa-map-marker mr-2"></i
-            >Palm Bay, FL &middot; open to relocate anywhere in the US
-            <i class="fa fa-envelope ml-3 mr-2"></i
+          <div class="hero-role">Product Designer</div>
+          <p class="hero-lead">
+            I design internal tools and data-heavy dashboards, and I build them too.
+          </p>
+          <p class="hero-sub">
+            Master's in Human-Centered Interaction Design and 10+ years building
+            web and mobile interfaces, most recently in React, Angular and Flutter.
+          </p>
+          <p class="status-line mb-4">
+            <i class="fa fa-map-marker mr-2"></i>Palm Bay, FL
+            &middot; Open to relocate anywhere in the US &middot; Full-time
+            <br />
+            <i class="fa fa-envelope mr-2"></i
             ><a class="resume-email" href="mailto:deepak.guptha.s@gmail.com"
               >deepak.guptha.s@gmail.com</a
             >
-          </div>
-          <p class="mb-3">
-            I'm a designer who speaks developer. With a background in both
-            Human-Centered Interaction Design and full-stack development, I specialize
-            in turning complex problems into clean, accessible interfaces that
-            people actually enjoy using.
-          </p>
-          <p class="mb-3">
-            My sweet spot? Bridging that gap between beautiful design and solid
-            engineering. I love taking a design from Figma and making it come to
-            life with React and TypeScript, ensuring it's not just pretty but
-            actually works beautifully at scale.
-          </p>
-          <p class="mb-5">
-            I'm currently looking for Product Designer, UI/UX Designer and Software
-            Developer (UI/UX) roles, based in Florida and ready to relocate
-            anywhere in the US.
+            &middot; Updated December 2026
           </p>
           <ul class="list-inline list-social-icons mb-0">
             <li
@@ -368,9 +355,9 @@
         <div class="my-auto">
           <h2 class="mb-5 text-primary">Projects</h2>
 
-          <!-- Figma - Design UX / UI Projects  -->
-          <div class="subheading mb-3">UX / UI Design Projects</div>
-          <div class="projects-image-section">
+          <!-- Selected work -->
+          <div class="subheading mb-3">Selected work</div>
+          <div class="projects-image-section selected-work">
             <div class="image-container">
               <a href="projects/trade-show-platform/trade-show-platform-project.html">
                 <img
@@ -380,7 +367,63 @@
                 />
                 <span>Tradeshow Management Platform</span>
               </a>
+              <div class="card-meta">
+                <h3>From scattered spreadsheets to one tradeshow platform</h3>
+                <p>Product design, design system and Figma prototype for an exhibitor who ran every show in Excel. One of two designers.</p>
+                <a href="projects/trade-show-platform/trade-show-platform-project.html">Read the case study</a>
+              </div>
             </div>
+            <div class="image-container">
+              <!-- Thumbnail Project Image  -->
+              <a
+                href="/img/project-portfolio/detailed/kb-design-mood-app.png"
+                class="image-link"
+              >
+                <img
+                  src="/src/img/project-portfolio/thumbnails/kb-design-mood-app.png"
+                  loading="lazy"
+                  alt="KB Design Mood Light App"
+                />
+                <span>Mood Light App</span>
+              </a>
+              <!-- Project Description  -->
+              <div class="text-container">
+                <h5>Mood Light App</h5>
+                <p>
+                  Designed the KB Design Mood Light App in Figma, featuring
+                  clean, user-friendly layouts and intuitive navigation. You can
+                  view the KB Designs project here<br /><strong>Link:</strong>
+                  <a
+                    href="https://www.figma.com/proto/hapm6RhBzRIymr4smW8lLu/KB-Designs?node-id=95-839&t=7wK8Dth503BGc30G-1&starting-point-node-id=95%3A839"
+                    target="_blank"
+                    >View in Figma</a
+                  >
+                </p>
+              </div>
+              <div class="card-meta">
+                <h3>KB Designs Mood Light App</h3>
+                <p>Mobile app design and clickable prototype in Figma.</p>
+                <a href="https://www.figma.com/proto/hapm6RhBzRIymr4smW8lLu/KB-Designs?node-id=95-839&t=7wK8Dth503BGc30G-1&starting-point-node-id=95%3A839" target="_blank" rel="noreferrer">View the prototype</a>
+              </div>
+            </div>
+            <div class="image-container">
+              <a href="https://v-product-chatbox.vercel.app/" target="_blank" rel="noreferrer">
+                <div class="thumb-placeholder" aria-hidden="true"><i class="fa fa-comments-o"></i></div>
+                <span>V Product Chatbot</span>
+              </a>
+              <div class="card-meta">
+                <h3>Checking product photos for defects with AI</h3>
+                <p>Upload up to four product photos and get insights on quality and defects. React 19, TypeScript and LangChain.js.</p>
+                <a href="https://v-product-chatbox.vercel.app/" target="_blank" rel="noreferrer">Live demo</a> &middot; <a href="https://github.com/vzan2012/v-product-chatbox" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </div>
+          <p class="mb-5"><a href="#earlier-work">See earlier work &darr;</a></p>
+
+          <!-- Earlier work -->
+          <h3 id="earlier-work" class="earlier-heading">Earlier work</h3>
+          <div class="subheading mb-3">UX / UI design</div>
+          <div class="projects-image-section">
             <div class="image-container">
               <!-- Thumbnail Project Image  -->
               <a href="projects/imovies/imovies-project.html">
@@ -420,6 +463,17 @@
             </div>
             <div class="image-container">
               <!-- Thumbnail Project Image  -->
+              <a href="projects/cbay-dvr/cbay-dvr-project.html">
+                <img
+                  src="/src/img/project-portfolio/thumbnails/cbay-screen.png"
+                  alt="CBAY DVR iOS App"
+                  loading="lazy"
+                />
+                <span>CBAY DVR iOS App</span>
+              </a>
+            </div>
+            <div class="image-container">
+              <!-- Thumbnail Project Image  -->
               <a
                 href="/img/project-portfolio/detailed/mini-restaurant.png"
                 class="image-link"
@@ -446,45 +500,10 @@
                 </p>
               </div>
             </div>
-            <div class="image-container">
-              <!-- Thumbnail Project Image  -->
-              <a
-                href="/img/project-portfolio/detailed/kb-design-mood-app.png"
-                class="image-link"
-              >
-                <img
-                  src="/src/img/project-portfolio/thumbnails/kb-design-mood-app.png"
-                  loading="lazy"
-                  alt="KB Design Mood Light App"
-                />
-                <span>Mood Light App</span>
-              </a>
-              <!-- Project Description  -->
-              <div class="text-container">
-                <h5>Mood Light App</h5>
-                <p>
-                  Designed the KB Design Mood Light App in Figma, featuring
-                  clean, user-friendly layouts and intuitive navigation. You can
-                  view the KB Designs project here<br /><strong>Link:</strong>
-                  <a
-                    href="https://www.figma.com/proto/hapm6RhBzRIymr4smW8lLu/KB-Designs?node-id=95-839&t=7wK8Dth503BGc30G-1&starting-point-node-id=95%3A839"
-                    target="_blank"
-                    >View in Figma</a
-                  >
-                </p>
-              </div>
-            </div>
-            <div class="image-container">
-              <!-- Thumbnail Project Image  -->
-              <a href="projects/cbay-dvr/cbay-dvr-project.html">
-                <img
-                  src="/src/img/project-portfolio/thumbnails/cbay-screen.png"
-                  alt="CBAY DVR iOS App"
-                  loading="lazy"
-                />
-                <span>CBAY DVR iOS App</span>
-              </a>
-            </div>
+          </div>
+
+          <div class="subheading mb-3">Agency apps (ImagiNET Ventures)</div>
+          <div class="projects-image-section">
             <div class="image-container">
               <!-- Thumbnail Project Image  -->
               <a
@@ -503,13 +522,7 @@
                 <h5>Docizzle App</h5>
                 <p>
                   A patient-focused scheduling iOS app for booking and managing
-                  doctor visits with ease.<br /><strong>Link:</strong>
-                  <a
-                    href="https://www.imaginetventures.com/our-works/health-care/docizzle"
-                    target="_blank"
-                    rel="noreferrer"
-                    >View Project</a
-                  >
+                  doctor visits with ease.
                 </p>
               </div>
             </div>
@@ -531,15 +544,7 @@
                 <h5>Randomry iOS App</h5>
                 <p>
                   A corporate meeting hub for scheduling, minutes, invites, and
-                  team communication—all in one place.<br /><strong
-                    >Link:</strong
-                  >
-                  <a
-                    href="https://www.imaginetventures.com/our-works/corporate/randomry/"
-                    target="_blank"
-                    rel="noreferrer"
-                    >View Project</a
-                  >
+                  team communication—all in one place.
                 </p>
               </div>
             </div>
@@ -561,15 +566,7 @@
                 <h5>Judge Me - App</h5>
                 <p>
                   A social platform for singers to share recordings and receive
-                  public feedback through likes, comments, and ratings.<br /><strong
-                    >Link:</strong
-                  >
-                  <a
-                    href="https://www.imaginetventures.com/our-works/arts/judge-me"
-                    target="_blank"
-                    rel="noreferrer"
-                    >View Project</a
-                  >
+                  public feedback through likes, comments, and ratings.
                 </p>
               </div>
             </div>
@@ -591,15 +588,7 @@
                 <h5>Hungry Tiger - App</h5>
                 <p>
                   Food ordering and delivery app with restaurant search, menu
-                  browsing, time-scheduled orders, and live tracking.<br /><strong
-                    >Link:</strong
-                  >
-                  <a
-                    href="https://www.imaginetventures.com/our-works/hospitality/hungry-tiger/"
-                    target="_blank"
-                    rel="noreferrer"
-                    >View Project</a
-                  >
+                  browsing, time-scheduled orders, and live tracking.
                 </p>
               </div>
             </div>
@@ -621,24 +610,73 @@
                 <h5>Everwin - App</h5>
                 <p>
                   A school communication hub for parents to access events,
-                  schedules, announcements, and campus info in real-time.<br /><strong
+                  schedules, announcements, and campus info in real-time.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="subheading mb-3">React prototypes</div>
+          <div class="projects-image-section">
+            <div class="image-container">
+              <!-- Thumbnail Project Image  -->
+              <a
+                href="/img/project-portfolio/detailed/astronomy-photo-of-the-day.png"
+                class="image-link"
+              >
+                <img
+                  src="/src/img/project-portfolio/thumbnails/astronomy-photo-of-the-day.png"
+                  loading="lazy"
+                  alt="Astronomy Photo of the Day"
+                />
+                <span>APOD</span>
+              </a>
+              <!-- Project Description  -->
+              <div class="text-container">
+                <h5>Astronomy - Photo of the Day</h5>
+                <p>
+                  A React app that shows NASA's Astronomy Picture (or Video) of
+                  the Day, fetched live from the NASA APOD API.
+                  <br /><strong>Link:</strong>
+                  <a href="https://apod-react-six.vercel.app/" target="_blank"
+                    >https://apod-react-six.vercel.app/</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="image-container">
+              <!-- Thumbnail Project Image  -->
+              <a
+                href="/img/project-portfolio/detailed/natural-event-tracker.png"
+                class="image-link"
+              >
+                <img
+                  src="/src/img/project-portfolio/thumbnails/natural-event-tracker.png"
+                  loading="lazy"
+                  alt="Natural Event Tracker"
+                />
+                <span>Natural Event Tracker</span>
+              </a>
+              <!-- Project Description  -->
+              <div class="text-container">
+                <h5>Natural Event Tracker</h5>
+                <p>
+                  A React app that visualizes natural events happening on Earth,
+                  using data from the NASA EONET API. Built with Vite and
+                  Chakra UI. <br /><strong
                     >Link:</strong
                   >
                   <a
-                    href="https://www.imaginetventures.com/our-works/education/everwin-vidhyashram/"
+                    href="https://natural-event-tracker-xi.vercel.app/"
                     target="_blank"
-                    rel="noreferrer"
-                    >View Project</a
+                    >https://natural-event-tracker-xi.vercel.app/</a
                   >
                 </p>
               </div>
             </div>
           </div>
 
-          <!-- Envato and Shutterstock Projects  -->
-          <div class="subheading mb-3">
-            Envato &amp; Shutterstock - Design Projects
-          </div>
+          <div class="subheading mb-3">Illustration</div>
           <div class="projects-image-section">
             <div class="image-container">
               <!-- Thumbnail Project Image  -->
@@ -699,82 +737,8 @@
             </div>
           </div>
 
-          <!-- ReactJS - Project Section  -->
-          <div class="subheading mb-3">ReactJS Projects</div>
-          <div class="projects-image-section">
-            <div class="image-container">
-              <!-- Thumbnail Project Image  -->
-              <a
-                href="/img/project-portfolio/detailed/astronomy-photo-of-the-day.png"
-                class="image-link"
-              >
-                <img
-                  src="/src/img/project-portfolio/thumbnails/astronomy-photo-of-the-day.png"
-                  loading="lazy"
-                  alt="Astronomy Photo of the Day"
-                />
-                <span>APOD</span>
-              </a>
-              <!-- Project Description  -->
-              <div class="text-container">
-                <h5>Astronomy - Photo of the Day</h5>
-                <p>
-                  A React app that shows NASA's Astronomy Picture (or Video) of
-                  the Day, fetched live from the NASA APOD API.
-                  <br /><strong>Link:</strong>
-                  <a href="https://apod-react-six.vercel.app/" target="_blank"
-                    >https://apod-react-six.vercel.app/</a
-                  >
-                </p>
-              </div>
-            </div>
-            <div class="image-container">
-              <!-- Thumbnail Project Image  -->
-              <a
-                href="/img/project-portfolio/detailed/natural-event-tracker.png"
-                class="image-link"
-              >
-                <img
-                  src="/src/img/project-portfolio/thumbnails/natural-event-tracker.png"
-                  loading="lazy"
-                  alt="Natural Event Tracker"
-                />
-                <span>Natural Event Tracker</span>
-              </a>
-              <!-- Project Description  -->
-              <div class="text-container">
-                <h5>Natural Event Tracker</h5>
-                <p>
-                  A React app that visualizes natural events happening on Earth,
-                  using data from the NASA EONET API. Built with Vite and
-                  Chakra UI. <br /><strong
-                    >Link:</strong
-                  >
-                  <a
-                    href="https://natural-event-tracker-xi.vercel.app/"
-                    target="_blank"
-                    >https://natural-event-tracker-xi.vercel.app/</a
-                  >
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <!-- AI Projects  -->
-          <div class="subheading mb-3 mt-5">AI Projects</div>
+          <div class="subheading mb-3">AI experiments</div>
           <div class="ai-projects">
-            <div class="mb-4">
-              <h5>V Product Chatbot</h5>
-              <p class="mb-1">
-                An AI chatbot for batch analysis of product images: upload up to
-                four photos and get insights on quality and defects. Built with
-                React 19, TypeScript, Vite, Tailwind CSS v4 and LangChain.js,
-                using Groq (Qwen 2.5-VL, Llama 3.3) and Google Gemini.
-              </p>
-              <a href="https://v-product-chatbox.vercel.app/" target="_blank" rel="noreferrer">Live demo</a>
-              &middot;
-              <a href="https://github.com/vzan2012/v-product-chatbox" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
             <div class="mb-4">
               <h5>Multilingual RAG Pipeline</h5>
               <p class="mb-1">
@@ -1745,7 +1709,7 @@
             </li>
           </ul>
           <ul class="fa-ul mt-2 mb-5 pl-3 b-points">
-            <li><i class="fa fa-asterisk" aria-hidden="true"></i> Design: Figma, wireframing, prototyping, design systems, usability testing, WCAG 2.1 accessibility</li>
+            <li><i class="fa fa-asterisk" aria-hidden="true"></i> Design: Figma, wireframing, prototyping, design systems, WCAG 2.1 accessibility</li>
             <li><i class="fa fa-asterisk" aria-hidden="true"></i> Front end: React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, React Native, Angular</li>
             <li><i class="fa fa-asterisk" aria-hidden="true"></i> Back end &amp; data: Node.js, NestJS, GraphQL, REST, Go, Python (Django), PostgreSQL, MySQL, MongoDB</li>
             <li><i class="fa fa-asterisk" aria-hidden="true"></i> AI: Gemini AI, LangChain.js, AI-powered interfaces</li>
@@ -1787,7 +1751,7 @@
         <div class="my-auto">
           <h2 class="mb-5 text-primary">Interests</h2>
           <p>
-            Apart from being a UI developer, I enjoy reading
+            Outside of work, I enjoy reading
             books, watching movies and visiting places.
           </p>
           <p class="mb-0">

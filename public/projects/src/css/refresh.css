@@ -1,0 +1,134 @@
+/* Typography and hero refresh (portfolio-roast-fixes) */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-latin-wght-italic.woff2') format('woff2');
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #3a3f45;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6,
+.subheading,
+#sideNav .navbar-nav .nav-item .nav-link {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-transform: none;
+  letter-spacing: -0.02em;
+  color: #1f2328;
+}
+h2 { font-size: 2.25rem; font-weight: 700; }
+h3 { font-size: 1.35rem; font-weight: 650; }
+.subheading { text-transform: none; font-weight: 500; font-size: 1.05rem; }
+#sideNav .navbar-nav .nav-item .nav-link {
+  text-transform: none;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* Hero */
+#about .my-auto { max-width: 46rem; }
+#about h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+}
+#about .hero-role {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #b07a00;
+  margin-top: 0.75rem;
+}
+#about .hero-lead {
+  font-size: 1.6rem;
+  line-height: 1.35;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #1f2328;
+  margin: 1.5rem 0 1rem;
+}
+#about .hero-sub { font-size: 1.05rem; color: #555b62; margin-bottom: 1.75rem; }
+#about .status-line {
+  font-size: 0.92rem;
+  color: #6a7077;
+  line-height: 1.9;
+}
+#about .status-line .fa { color: #9aa0a6; width: 1rem; }
+
+
+@media (max-width: 767px) {
+  #about h1 { font-size: 2.4rem; text-align: left; }
+  #about .hero-lead { font-size: 1.3rem; }
+}
+
+/* Social icons and mobile photo */
+#about .list-social-icons .fa-stack { font-size: 1.05rem; }
+#about .img-profile {
+  width: 9rem;
+  height: 9rem;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 4px #fdb71a;
+}
+
+/* Selected work and Earlier work */
+.selected-work { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.selected-work .card-meta { padding: 1rem 1.15rem 1.25rem; }
+.selected-work .card-meta h3 { font-size: 1.1rem; line-height: 1.35; margin-bottom: 0.4rem; }
+.selected-work .card-meta p { font-size: 0.92rem; color: #555b62; margin-bottom: 0.6rem; }
+.selected-work .card-meta a { font-size: 0.92rem; font-weight: 600; }
+.thumb-placeholder {
+  height: 200px; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #fff4d6, #fdb71a); color: #1f2328; font-size: 3.5rem;
+}
+.earlier-heading { font-size: 1.6rem; margin: 1rem 0 1.5rem; padding-top: 2rem; border-top: 1px solid #e6e8eb; }
+.selected-work .image-container > a > span { display: none; }
+.selected-work .image-container .card-meta a {
+  display: inline; color: #b06a00; box-shadow: none; transform: none;
+}
+.selected-work .image-container .card-meta a:hover { text-decoration: underline; }
+
+/* Case-study pages */
+.project-container { max-width: 52rem; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+.project-hero-image-section { margin: 1rem 0 2.5rem; }
+.project-hero-image-section img {
+  max-width: 100%; height: auto; border: 1px solid #e6e8eb; border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.06);
+}
+.project-header-section { text-align: left; margin-bottom: 2.5rem; }
+.project-header-section h1 {
+  font-size: 2.6rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.03em; color: #1f2328;
+}
+.project-subtitle { font-size: 1rem; color: #6a7077; font-weight: 500; }
+.project-section { margin-bottom: 2.75rem; }
+.project-section h2 {
+  font-size: 1.45rem; font-weight: 700; color: #1f2328; border-bottom: none;
+  padding-bottom: 0; margin-bottom: 0.9rem;
+}
+.project-section h3 { font-size: 1.1rem; }
+.project-section p, .project-section li { font-size: 1.02rem; line-height: 1.7; color: #3a3f45; }
+.project-section img { max-width: 100%; height: auto; border-radius: 10px; }
+.prototype-button { border-radius: 8px; }
+@media (max-width: 767px) {
+  .project-header-section h1 { font-size: 2rem; }
+  .project-container { padding: 1rem 1rem 3rem; }
+}
