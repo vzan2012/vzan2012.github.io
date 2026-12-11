@@ -132,3 +132,53 @@ h3 { font-size: 1.35rem; font-weight: 650; }
   .project-header-section h1 { font-size: 2rem; }
   .project-container { padding: 1rem 1rem 3rem; }
 }
+.section-heading { font-size: 1.6rem; margin: 0 0 1.5rem; }
+#projects .subheading {
+  font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: #6a7077; margin-top: 0.5rem;
+}
+
+/* WCAG 2.1 AA contrast: accent text on white must reach 4.5:1 */
+.text-primary { color: #8a5a00 !important; }
+#about .hero-role { color: #8a5a00; }
+#about a,
+.resume-section a:not(.btn):not(.image-link),
+.selected-work .image-container .card-meta a,
+.project-container a:not(.prototype-button),
+.back-button,
+.projects-section p a,
+.ai-projects a { color: #8a5a00; }
+#about .list-social-icons a { color: #343a40; }
+#about .list-social-icons a:hover, #about .list-social-icons a:focus { color: #8a5a00; }
+a:focus-visible { outline: 2px solid #8a5a00; outline-offset: 2px; }
+
+/* Hero: featured work on wide screens */
+#about .my-auto { max-width: none; width: 100%; }
+#about .hero-text { max-width: 46rem; }
+#about .hero-visual { display: block; margin-top: 2rem; text-decoration: none; }
+#about .hero-visual img {
+  width: 100%; height: auto; display: block; border-radius: 12px;
+  border: 1px solid #e6e8eb; box-shadow: 0 10px 30px rgba(31, 35, 40, 0.12);
+}
+#about .hero-visual-caption {
+  display: block; margin-top: 0.7rem; font-size: 0.9rem; font-weight: 600; color: #8a5a00;
+}
+@media (min-width: 768px) and (max-width: 1199px) { #about .hero-visual { max-width: 36rem; } }
+@media (min-width: 1200px) {
+  #about .hero-grid {
+    display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 3.5rem; align-items: center;
+  }
+  #about .hero-visual {
+    display: block; text-decoration: none;
+    transition: transform 0.2s ease;
+  }
+  #about .hero-visual:hover { transform: translateY(-4px); }
+  #about .hero-visual img {
+    width: 100%; height: auto; display: block; border-radius: 14px;
+    border: 1px solid #e6e8eb; box-shadow: 0 18px 50px rgba(31, 35, 40, 0.14);
+  }
+  #about .hero-visual-caption {
+    display: block; margin-top: 0.9rem; font-size: 0.92rem; font-weight: 600; color: #8a5a00;
+  }
+}
